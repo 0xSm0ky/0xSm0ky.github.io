@@ -14,6 +14,7 @@
   --accent: #2563eb;
   --accent-dim: #1d4ed8;
   --border: #e6e6e6;
+  --mark: #fff3a3;
   --max-width: 720px;
 
   --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -30,6 +31,14 @@
   --accent: #b794f4;
   --accent-dim: #8b5cf6;
   --border: #20242b;
+  --mark: #5b4a12;
+}
+
+mark {
+  background: var(--mark);
+  color: inherit;
+  padding: 0 0.15em;
+  border-radius: 3px;
 }
 
 * {

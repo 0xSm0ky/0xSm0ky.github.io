@@ -16,6 +16,26 @@ function rehypeExternalLinks() {
   };
 }
 
+// Obsidian-style highlights: ==text== becomes <mark>text</mark>. Code spans are untouched.
+// shortcut: only plain text inside ==...== (no **bold** or links inside a highlight).
+function remarkHighlight() {
+  return (tree) => {
+    visit(tree, 'text', (node, index, parent) => {
+      if (!parent || index == null || !node.value.includes('==')) return;
+      const parts = node.value.split(/==([^=\n]+?)==/);
+      if (parts.length === 1) return;
+      const out = parts
+        .map((value, i) =>
+          i % 2
+            ? { type: 'highlight', data: { hName: 'mark' }, children: [{ type: 'text', value }] }
+            : { type: 'text', value })
+        .filter((n) => n.type !== 'text' || n.value);
+      parent.children.splice(index, 1, ...out);
+      return index + out.length;
+    });
+  };
+}
+
 // Images are served at full quality on purpose (passthrough below); mark them so the
 // dev-toolbar audit stops suggesting the Image component for them.
 function rehypeMarkImages() {
@@ -60,6 +80,7 @@ export default defineConfig({
       theme: 'github-light',
       wrap: true,
     },
+    remarkPlugins: [remarkHighlight],
     remarkRehype: {
       footnoteLabel: 'هامش',
       footnoteBackLabel: 'رجوع',
