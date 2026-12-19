@@ -15,7 +15,7 @@ const rssHref = `${base}/rss.xml`;
 // Absolute URLs are required by WhatsApp / most social scrapers.
 const site = Astro.site ?? new URL('https://0xSm0ky.github.io');
 const canonical = new URL(Astro.url.pathname, site).href;
-const ogImage = new URL(image ?? `${base}/og-default.png`, site).href;
+const ogImage = new URL(image ?? `${base}/og-default.jpg`, site).href;
 const siteName = '0xSm0ky blog';
 ---
 <!doctype html>
@@ -37,7 +37,6 @@ const siteName = '0xSm0ky blog';
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:secure_url" content={ogImage} />
-    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={title} />
