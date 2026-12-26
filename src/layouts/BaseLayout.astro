@@ -56,12 +56,15 @@ const siteName = '0xSm0ky blog';
       <slot />
     </main>
     {import.meta.env.PROD && (
-      <script
-        is:inline
-        data-goatcounter="https://0xsm0ky.goatcounter.com/count"
-        async
-        src="//gc.zgo.at/count.js"
-      ></script>
+      <>
+        <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-4QTQ2QHY5V"></script>
+        <script is:inline>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-4QTQ2QHY5V');
+        </script>
+      </>
     )}
   </body>
 </html>
