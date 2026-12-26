@@ -22,8 +22,23 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const dateStr = date.toISOString().slice(0, 10);
 const updatedStr = updated ? updated.toISOString().slice(0, 10) : null;
 const toc = headings.filter((h) => h.depth <= 4);
+
+const site = Astro.site ?? new URL('https://0xSm0ky.github.io');
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  ...(description ? { description } : {}),
+  datePublished: date.toISOString(),
+  dateModified: (updated ?? date).toISOString(),
+  image: new URL(image ?? `${base}/og-default.jpg`, site).href,
+  inLanguage: lang,
+  author: { '@type': 'Person', name: '0xSm0ky', url: new URL(`${base}/about/`, site).href },
+  publisher: { '@type': 'Person', name: '0xSm0ky' },
+  mainEntityOfPage: { '@type': 'WebPage', '@id': new URL(Astro.url.pathname, site).href },
+};
 ---
-<BaseLayout title={title} description={description} image={image} type="article">
+<BaseLayout title={title} description={description} image={image} type="article" jsonLd={jsonLd}>
   <article data-lang={lang}>
     <header class="post-header">
       <h1>{title}</h1>
