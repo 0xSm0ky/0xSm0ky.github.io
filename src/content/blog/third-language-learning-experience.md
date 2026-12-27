@@ -4,7 +4,7 @@ description: تجربتي في تعلم الأردية بمنهجية الانغ
 date: 2026-08-12
 lang: ar
 draft: false
-tags: ["urdu", "language"]
+tags: ["أردية", "لغة"]
 ---
 
 بديت أتعلم أردو بدون سبب جِدّي.

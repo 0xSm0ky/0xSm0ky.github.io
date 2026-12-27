@@ -11,6 +11,10 @@ Anything starting with `_` is ignored by Astro and will not become a page:
 - `_attachments/` — images for posts
 - `_drafts/` — optional scratch folder
 
+## Writing style
+
+Posts are written in **English** or **Modern Standard Arabic (الفصحى)** only. No colloquial or dialect Arabic (عامية/لهجة) in titles, descriptions or body text. A dialect phrase may appear only as a quotation, in quotes.
+
 ## Creating a post
 
 1. `Cmd/Ctrl+N` — new note in the vault root.
