@@ -3,7 +3,7 @@ title: "One Key in a Web Bundle: How a POS Dashboard Exposed Its Whole Azure Sto
 description: A public JavaScript bundle carried an Azure Storage account key, and a too-wide SAS scope turned it into access to the whole account, database backups included.
 date: 2026-12-27
 lang: en
-draft: true
+draft: false
 tags: ["secrets", "disclosure"]
 ---
 
