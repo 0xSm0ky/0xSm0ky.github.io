@@ -14,7 +14,7 @@ const { slug, title, description, date, lang, tags = [], pinned = false } = Astr
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const dateStr = date.toISOString().slice(0, 10);
 ---
-<li class="post-card" data-lang={lang}>
+<li class="post-card" data-lang={lang} lang={lang}>
   <div class="post-card__meta">
     <span>{dateStr}</span>
     {pinned && <span class="post-card__pin">📌 {lang === 'ar' ? 'مثبت' : 'Pinned'}</span>}

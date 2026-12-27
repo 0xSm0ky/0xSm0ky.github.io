@@ -8,8 +8,9 @@ interface Props {
   image?: string;
   type?: 'website' | 'article';
   jsonLd?: Record<string, unknown>;
+  lang?: 'en' | 'ar';
 }
-const { title, description, image, type = 'website', jsonLd } = Astro.props;
+const { title, description, image, type = 'website', jsonLd, lang = 'en' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const rssHref = `${base}/rss.xml`;
 
@@ -20,7 +21,7 @@ const ogImage = new URL(image ?? `${base}/og-default.jpg`, site).href;
 const siteName = '0xSm0ky blog';
 ---
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang={lang} dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,6 +34,7 @@ const siteName = '0xSm0ky blog';
     {/* Open Graph (Facebook, WhatsApp, LinkedIn, Discord, Slack) */}
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content={siteName} />
+    <meta property="og:locale" content={lang === 'ar' ? 'ar_SA' : 'en_US'} />
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     <meta property="og:url" content={canonical} />
