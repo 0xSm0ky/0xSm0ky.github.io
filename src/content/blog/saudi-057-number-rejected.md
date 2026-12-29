@@ -70,7 +70,7 @@ npm ls intl-tel-input libphonenumber-js google-libphonenumber awesome-phonenumbe
 
 ---
 
-[^issue]: البلاغ 1380 في مستودع intl-tel-input - <https://github.com/jackocnr/intl-tel-input/issues/1380>
-[^notes]: سجل إصدارات libphonenumber - <https://github.com/google/libphonenumber/blob/master/release_notes.txt>، وملف البيانات - <https://github.com/google/libphonenumber/blob/master/resources/PhoneNumberMetadata.xml>
-[^wiki]: أرقام الهواتف في السعودية، ويكيبيديا - <https://en.wikipedia.org/wiki/Telephone_numbers_in_Saudi_Arabia>
-[^validator]: ملف isMobilePhone في validator.js - <https://github.com/validatorjs/validator.js/blob/master/src/lib/isMobilePhone.js>
+[^issue]: [البلاغ 1380 في مستودع intl-tel-input](https://github.com/jackocnr/intl-tel-input/issues/1380)
+[^notes]: [سجل إصدارات libphonenumber](https://github.com/google/libphonenumber/blob/master/release_notes.txt)، و[ملف البيانات](https://github.com/google/libphonenumber/blob/master/resources/PhoneNumberMetadata.xml)
+[^wiki]: [أرقام الهواتف في السعودية، ويكيبيديا](https://en.wikipedia.org/wiki/Telephone_numbers_in_Saudi_Arabia)
+[^validator]: [ملف isMobilePhone في validator.js](https://github.com/validatorjs/validator.js/blob/master/src/lib/isMobilePhone.js)

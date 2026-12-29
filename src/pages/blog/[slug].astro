@@ -1,16 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import PostLayout from '../../layouts/PostLayout.astro';
+import { relatedPosts } from '../../lib/related';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => import.meta.env.PROD ? !data.draft : true);
   return posts.map((post) => ({
     params: { slug: post.slug },
-    props: { post },
+    props: { post, more: relatedPosts(post, posts) },
   }));
 }
 
-const { post } = Astro.props;
+const { post, more } = Astro.props;
 const { Content, headings } = await post.render();
 const { title, description, date, updated, lang, tags, cover } = post.data;
 ---
@@ -23,6 +24,7 @@ const { title, description, date, updated, lang, tags, cover } = post.data;
   lang={lang}
   headings={headings}
   tags={tags}
+  more={more}
 >
   <Content />
 </PostLayout>

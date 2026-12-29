@@ -80,7 +80,7 @@ One piece of advice comes before the rest: **treat the platform, and triage in p
 
 For a Saudi researcher, yes, with clear eyes. The low competition, the fast first response, and local payouts are real advantages, and the platform has improved since Tuwaiq took on the operations: response time and payment both got noticeably better. But the parts that matter most to a researcher have not moved. Triage still feels like an adversary rather than a partner, the programs themselves can feel reluctant to pay, the money is thin, and a reward can land below the advertised floor. Treat it as a side pursuit and a way to build a track record toward a job, not as a living.
 
-[^terms]: bugbounty.sa Terms and Conditions - <https://bugbounty.sa/terms> (archived 2026-12-19: <https://web.archive.org/web/20261219174055/https://bugbounty.sa/terms>)
-[^cst]: Communications, Space and Technology Commission (CST), corporate enrolment statistics on the Bug Bounty platform (2025) - <https://www.cst.gov.sa/en/media-center/news/N2025091001> (archived: <https://web.archive.org/web/20260611063047/https://www.cst.gov.sa/en/media-center/news/N2025091001>)
-[^saudipedia]: BugBounty Platform, Saudipedia - <https://saudipedia.com/en/bugbounty-platform> (archived 2026-12-19: <https://web.archive.org/web/20261219174218/https://saudipedia.com/en/bugbounty-platform>)
-[^xpost]: bugbounty.sa (@BugBountySA) platform statistics, posted 30 September - <https://x.com/BugBountySA/status/2105301492618150257>
+[^terms]: [bugbounty.sa Terms and Conditions](https://bugbounty.sa/terms) ([archived 2026-12-19](https://web.archive.org/web/20261219174055/https://bugbounty.sa/terms))
+[^cst]: [Communications, Space and Technology Commission (CST), corporate enrolment statistics on the Bug Bounty platform (2025)](https://www.cst.gov.sa/en/media-center/news/N2025091001) ([archived](https://web.archive.org/web/20260611063047/https://www.cst.gov.sa/en/media-center/news/N2025091001))
+[^saudipedia]: [BugBounty Platform, Saudipedia](https://saudipedia.com/en/bugbounty-platform) ([archived 2026-12-19](https://web.archive.org/web/20261219174218/https://saudipedia.com/en/bugbounty-platform))
+[^xpost]: [bugbounty.sa (@BugBountySA) platform statistics, posted 30 September](https://x.com/BugBountySA/status/2105301492618150257)

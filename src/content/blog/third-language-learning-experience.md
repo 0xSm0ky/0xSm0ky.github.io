@@ -90,12 +90,12 @@ tags: ["أردية", "لغة"]
 
 ---
 
-[^wiki]: تعلّم لغة الموروث (Heritage language learning)، ويكيبيديا - <https://en.wikipedia.org/wiki/Heritage_language_learning>
-[^refold]: ريفولد (Refold)، منهجية تعلم اللغات بالانغماس - <https://refold.la>
-[^wiki-lan]: قائمة اللغات حسب عدد المتحدثين، ويكيبيديا - <https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers>
-[^hindustani]: الهندوستانية (Hindustani)، الأصل المشترك للهندية والأردية، ويكيبيديا - <https://en.wikipedia.org/wiki/Hindustani_language>
-[^serbo]: الصربوكرواتية (Serbo-Croatian)، لغة واحدة متعددة المراكز بأربع صيغ رسمية انقسمت سياسيًا بعد تفكك يوغسلافيا، ويكيبيديا - <https://en.wikipedia.org/wiki/Serbo-Croatian>
-[^rekhta]: كيف تصنع الأردية مفرداتها (Word magic: how Urdu creates its vocabulary)، مدونة ريكتا (Rekhta Learning) - <https://rekhtalearning.com/blog/word-magic-how-urdu-creates-its-vocabulary/>
-[^azeemi]: How to bring a language to the future، مجلة Rest of World - <https://restofworld.org/2021/bringing-urdu-into-the-digital-age>
-[^matnsaz]: Matnsaz، لوحة مفاتيح أردية حديثة - <https://matnsaz.net>
-[^zeerak]: The Fight to Preserve the Urdu Script in the Digital World، مجلة TIME - <https://time.com/6317817/urdu-nastaliq-digital> (وأيضًا: Zeerak Ahmed brings software innovation to Urdu، Harvard MDE - <https://mde.harvard.edu/zeerak-ahmed-mde-18-brings-software-innovation-to-urdu>)
+[^wiki]: [تعلّم لغة الموروث (Heritage language learning)، ويكيبيديا](https://en.wikipedia.org/wiki/Heritage_language_learning)
+[^refold]: [ريفولد (Refold)، منهجية تعلم اللغات بالانغماس](https://refold.la)
+[^wiki-lan]: [قائمة اللغات حسب عدد المتحدثين، ويكيبيديا](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers)
+[^hindustani]: [الهندوستانية (Hindustani)، الأصل المشترك للهندية والأردية، ويكيبيديا](https://en.wikipedia.org/wiki/Hindustani_language)
+[^serbo]: [الصربوكرواتية (Serbo-Croatian)، لغة واحدة متعددة المراكز بأربع صيغ رسمية انقسمت سياسيًا بعد تفكك يوغسلافيا، ويكيبيديا](https://en.wikipedia.org/wiki/Serbo-Croatian)
+[^rekhta]: [كيف تصنع الأردية مفرداتها (Word magic: how Urdu creates its vocabulary)، مدونة ريكتا (Rekhta Learning)](https://rekhtalearning.com/blog/word-magic-how-urdu-creates-its-vocabulary/)
+[^azeemi]: [How to bring a language to the future، مجلة Rest of World](https://restofworld.org/2021/bringing-urdu-into-the-digital-age)
+[^matnsaz]: [Matnsaz، لوحة مفاتيح أردية حديثة](https://matnsaz.net)
+[^zeerak]: [The Fight to Preserve the Urdu Script in the Digital World، مجلة TIME](https://time.com/6317817/urdu-nastaliq-digital) (وأيضًا: [Zeerak Ahmed brings software innovation to Urdu، Harvard MDE](https://mde.harvard.edu/zeerak-ahmed-mde-18-brings-software-innovation-to-urdu))

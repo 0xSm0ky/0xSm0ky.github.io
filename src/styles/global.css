@@ -55,6 +55,9 @@ body {
   font-size: 16px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
+  /* Stop iPhone Safari from enlarging text in landscape. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 [dir='rtl'],
@@ -115,6 +118,10 @@ pre {
   font-size: 0.88rem;
   line-height: 1.55;
 }
+/* Long inline names (e.g. com.example.app.Class) would push the page sideways on phones. */
+:not(pre) > code { overflow-wrap: anywhere; }
+/* Wide tables scroll inside themselves instead of widening the page. */
+article table { display: block; max-width: 100%; overflow-x: auto; }
 pre code {
   background: transparent;
   border: none;
@@ -296,10 +303,11 @@ img { max-width: 100%; height: auto; border-radius: 6px; }
   margin: 0;
 }
 .post-toc__item {
-  margin: 0.25em 0;
+  margin: 0;
   font-size: 0.92rem;
 }
-.post-toc__item a { color: var(--fg-muted); border-bottom: none; }
+/* Block links with padding: a full-height tap target on phones (was 18px tall). */
+.post-toc__item a { display: block; padding: 0.3em 0; color: var(--fg-muted); border-bottom: none; }
 .post-toc__item a:hover { color: var(--accent); }
 .post-toc__item--3 { padding-inline-start: 1em; }
 .post-toc__item--4 { padding-inline-start: 2em; }
@@ -330,3 +338,21 @@ article[data-lang='en'] .post-header__meta { justify-content: flex-start; }
 /* ── Footnotes ────────────────────────── */
 .footnotes a { overflow-wrap: anywhere; }
 .footnotes li { margin: 0.6em 0; }
+/* Footnote numbers no longer push their line taller. */
+sup { line-height: 0; }
+/* Invisible overlay grows the tap area without changing line spacing. */
+a[data-footnote-ref] { position: relative; }
+a[data-footnote-ref]::after { content: ''; position: absolute; inset: -0.5em -0.6em; }
+/* The back arrow is tiny; padding makes it tappable. */
+.data-footnote-backref { display: inline-block; padding: 0 0.4em; }
+/* A source cited 7 times got 7 arrows; keep the first one only. */
+.data-footnote-backref ~ .data-footnote-backref { display: none; }
+
+/* ── More posts (end of a post) ───────── */
+.more-posts {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+.more-posts__title { margin: 0; font-size: 1.15rem; }
+.more-posts .post-list { margin-top: 1rem; }

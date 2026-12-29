@@ -1,6 +1,9 @@
 ---
+import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
 import { tagSlug } from '../lib/tags';
+import { firstParagraph } from '../lib/excerpt';
 
 interface Heading {
   depth: number;
@@ -16,8 +19,9 @@ interface Props {
   lang: 'en' | 'ar';
   headings?: Heading[];
   tags?: string[];
+  more?: CollectionEntry<'blog'>[];
 }
-const { title, description, image, date, updated, lang, headings = [], tags = [] } = Astro.props;
+const { title, description, image, date, updated, lang, headings = [], tags = [], more = [] } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const dateStr = date.toISOString().slice(0, 10);
 const updatedStr = updated ? updated.toISOString().slice(0, 10) : null;
@@ -68,4 +72,22 @@ const jsonLd = {
     )}
     <slot />
   </article>
+  {/* Readers who finish a post get a next step instead of a dead end. */}
+  {more.length > 0 && (
+    <section class="more-posts" lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'} data-pagefind-ignore>
+      <h2 class="more-posts__title">{lang === 'ar' ? 'تدوينات أخرى' : 'More posts'}</h2>
+      <ul class="post-list">
+        {more.map((p) => (
+          <PostCard
+            slug={p.slug}
+            title={p.data.title}
+            description={firstParagraph(p.body) || p.data.description}
+            date={p.data.date}
+            lang={p.data.lang}
+            tags={p.data.tags}
+          />
+        ))}
+      </ul>
+    </section>
+  )}
 </BaseLayout>
