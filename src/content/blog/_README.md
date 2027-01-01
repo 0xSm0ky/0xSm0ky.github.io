@@ -24,6 +24,7 @@ Posts are written in **English** or **Modern Standard Arabic (الفصحى)** on
    - Keep filenames lowercase, hyphen-separated, ASCII for clean URLs.
    - For Arabic posts, still use ASCII filenames; the `title` is what readers see.
 5. `git push` — GitHub Actions builds and deploys.
+6. Post the link on X: visitors from X read for minutes, most others leave within seconds.
 
 ## Frontmatter reference
 

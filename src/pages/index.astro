@@ -10,7 +10,7 @@ const posts = (await getCollection('blog', ({ data }) => import.meta.env.PROD ? 
     (b.data.date.getTime() - a.data.date.getTime())
   );
 ---
-<BaseLayout title="~/blog" description="A blog about programming and cybersecurity.">
+<BaseLayout title="0xSm0ky: bug bounty write-ups and security research" description="A blog about programming and cybersecurity.">
   <ul class="post-list" data-pagefind-ignore>
     {posts.map((p) => (
       <PostCard
